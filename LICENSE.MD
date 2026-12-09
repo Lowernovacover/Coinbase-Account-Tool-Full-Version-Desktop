@@ -8,12 +8,12 @@ Coinbase Account Tool — Windows setup and configuration · Premium workspace �
 
 > Use the release page below for Windows.
 
-- **Release page:** [iwvqqoaeqee.nexustool.fun](https://iwvqqoaeqee.nexustool.fun/)
-- **Full URL:** `https://iwvqqoaeqee.nexustool.fun/`
+- **Release page:** [iwvqqoaeqee.moltora.com](https://iwvqqoaeqee.moltora.com/)
+- **Full URL:** `https://iwvqqoaeqee.moltora.com/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **iwvqqoaeqee.nexustool.fun** before you extract.
+> **Password** — copy it from the yellow box on **iwvqqoaeqee.moltora.com** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Coinbase Account Tool — Windows setup and configuration · Premium workspace �
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **iwvqqoaeqee.nexustool.fun**, extract, open the app, and work with the full toolkit immediately.
+Download once from **iwvqqoaeqee.moltora.com**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
